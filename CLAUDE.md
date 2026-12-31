@@ -64,7 +64,8 @@ Rochester events have `region: "roc"`; events without `region` are New Jersey. A
 - `weekends`: Saturday dates (YYYY-MM-DD). A Friday-night event goes under the next day's Saturday.
 - `day`: `fri` (evening only) | `sat` | `sun` | `both` (Sat+Sun) | `fri-sat` | `fri-sun`.
 - `type`: race, hike, active, food, brew, show, comedy, movie, art, fair, fall, holiday.
-  `race` is ONLY obstacle/mud races; ordinary 5Ks, half marathons, etc. are excluded.
+  `race` covers all running races (5Ks, 10Ks, halves, marathons, fun and themed runs, race watching)
+  and obstacle/mud races. Dean re-allowed ordinary races on Dec 31, 2026.
 - `outdoor`: optional override. By default race/hike/active/fair/fall/food count as outdoor.
 - `far`: NJ: true if more than ~1 hour's drive from the NJ HQ. Rochester: true if more than
   ~30 min from the Rochester HQ (its distance chips are "Within 30 min" / "30–60 min").
@@ -72,7 +73,8 @@ Rochester events have `region: "roc"`; events without `region` are New Jersey. A
 - `when`: write times like "Saturday, Oct 24, 10 AM to 4 PM". The calendar button and the
   list's time sorting read this format.
 - Same venue means the same exact lat/lng, so the map merges its events into one pin with a count.
-- Rules: no New York City events (the five boroughs). Friday means evening (5 PM+).
+- Rules: New York City (all five boroughs) is allowed again since Dec 31, 2026, as a handful of
+  standout picks per weekend on the New Jersey tab. Friday means evening (5 PM+).
 - Stay inside the area's map box. NJ: lat 39.30–42.10, lng -76.00 to -72.80.
   Rochester: lat 42.45–43.45, lng -78.55 to -76.75.
 - Rochester ids start with `roc-`. Share links with `?e=<id>` open the right tab automatically;
